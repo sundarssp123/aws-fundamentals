@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Operation Cloud Vault — Fictional Criminal Intelligence Database</title>
+  <meta name="description" content="OPERATION CLOUD VAULT — a fictional criminal intelligence portal built for an Amazon S3 static website hosting demonstration. Educational use only.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#07080a">
+  <link rel="icon" href="public/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="src/styles/main.css">
+  <script type="module" src="src/main.js"></script>
+</head>
+<body>
+  <button class="skip-link" type="button" data-skip>Skip to content</button>
+
+  <header class="topbar" id="topbar">
+    <div class="topbar__inner">
+      <a class="brand" href="#/dashboard" aria-label="Operation Cloud Vault — dashboard">
+        <img class="brand__mark" src="public/favicon.svg" alt="" width="36" height="36">
+        <span class="brand__text">
+          <span class="brand__title">OPERATION CLOUD VAULT</span>
+          <span class="brand__sub">Classified Criminal Intelligence Database</span>
+        </span>
+      </a>
+
+      <nav class="nav" id="primary-nav" aria-label="Primary">
+        <a class="nav__link" href="#/dashboard" data-nav="dashboard">Dashboard</a>
+        <a class="nav__link" href="#/directory" data-nav="directory">Criminal Directory</a>
+        <a class="nav__link" href="#/records" data-nav="records">Investigation Records</a>
+        <a class="nav__link" href="#/about" data-nav="about">About Archive</a>
+        <span class="nav__operator">Operator: <strong>SSP</strong></span>
+      </nav>
+
+      <div class="topbar__meta">
+        <span class="classified-pill" title="Fictional classification marking"><span class="classified-pill__dot" aria-hidden="true"></span>CLASSIFIED</span>
+        <span class="operator">Operator: <strong>SSP</strong></span>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="disclaimer-strip" role="note">
+      <span>FICTIONAL INTELLIGENCE SYSTEM — EDUCATIONAL DEMONSTRATION ONLY</span>
+    </div>
+  </header>
+
+  <main class="main" id="main" tabindex="-1" aria-live="polite">
+    <div class="boot">
+      <span class="boot__bar"></span>
+      <span class="boot__text">LOADING ARCHIVE INDEX…</span>
+    </div>
+    <noscript>
+      <p class="noscript">OPERATION CLOUD VAULT requires JavaScript to display the archive.</p>
+    </noscript>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <p class="footer__disclaimer">OPERATION CLOUD VAULT — FICTIONAL INTELLIGENCE DATABASE — FOR AWS EDUCATIONAL DEMONSTRATION ONLY.</p>
+      <p class="footer__meta">Static site · Amazon S3 website hosting demo · No backend · No AWS credentials in browser</p>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+    <div class="lightbox__backdrop" data-lightbox-close></div>
+    <div class="lightbox__panel">
+      <div class="lightbox__bar">
+        <span class="lightbox__title" id="lightbox-title"></span>
+        <div class="lightbox__actions">
+          <button class="btn btn--ghost btn--sm" type="button" data-lightbox-zoom aria-pressed="false">Zoom 1:1</button>
+          <button class="btn btn--ghost btn--sm" type="button" data-lightbox-close aria-label="Close image viewer">Close ✕</button>
+        </div>
+      </div>
+      <div class="lightbox__stage" data-lightbox-stage>
+        <img class="lightbox__img" alt="">
+      </div>
+      <p class="lightbox__hint">Click image or press <kbd>Z</kbd> to toggle zoom · <kbd>Esc</kbd> to close</p>
+    </div>
+  </div>
+</body>
+</html>

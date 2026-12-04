@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 360" role="img" aria-label="Classified silhouette placeholder — no photograph on file">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#151a23"/>
+      <stop offset="1" stop-color="#0b0e13"/>
+    </linearGradient>
+    <linearGradient id="fig" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2b3340"/>
+      <stop offset="1" stop-color="#1a2029"/>
+    </linearGradient>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M20 0H0V20" fill="none" stroke="#ffffff" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="300" height="360" fill="url(#bg)"/>
+  <rect width="300" height="360" fill="url(#grid)"/>
+  <!-- height chart ticks -->
+  <g stroke="#ffffff" stroke-opacity="0.08">
+    <line x1="0" y1="60" x2="300" y2="60"/>
+    <line x1="0" y1="120" x2="300" y2="120"/>
+    <line x1="0" y1="180" x2="300" y2="180"/>
+    <line x1="0" y1="240" x2="300" y2="240"/>
+    <line x1="0" y1="300" x2="300" y2="300"/>
+  </g>
+  <!-- silhouette -->
+  <g fill="url(#fig)">
+    <ellipse cx="150" cy="138" rx="50" ry="60"/>
+    <rect x="128" y="185" width="44" height="36" rx="10"/>
+    <path d="M40 360c0-74 46-130 110-130s110 56 110 130z"/>
+  </g>
+  <!-- crop marks -->
+  <g fill="none" stroke="#d4a440" stroke-opacity="0.55" stroke-width="2">
+    <path d="M18 40V18h22"/>
+    <path d="M260 18h22v22"/>
+    <path d="M282 320v22h-22"/>
+    <path d="M40 342H18v-22"/>
+  </g>
+  <text x="150" y="44" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" letter-spacing="3" fill="#8b94a3">NO PHOTOGRAPH ON FILE</text>
+</svg>

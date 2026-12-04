@@ -1,0 +1,21 @@
+# Build output (attached to GitHub Releases as a ZIP instead)
+dist/
+*.zip
+
+# Dependencies (none today, but keep them out if added later)
+node_modules/
+
+# Editor / OS / tooling
+.claude/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Never commit credentials
+.env
+.env.*
+*.pem
+.aws/
+credentials
