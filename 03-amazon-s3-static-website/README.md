@@ -63,7 +63,12 @@ Save and type `confirm`.
 > If saving the bucket policy in Step 4 later fails with *Access denied*, Block Public Access is also on at the **account** level (S3 → *Block Public Access settings for this account*).
 
 ### Step 4: Bucket policy (public read for `website/` only)
-**Permissions** → **Bucket policy** → **Edit**:
+📄 **Ready-made file: [`bucket-policy.json`](bucket-policy.json)** (open it, click **Copy raw file**, and paste)
+
+1. **Permissions** → **Bucket policy** → **Edit**.
+2. Paste the policy below (same content as `bucket-policy.json`).
+3. Replace **`<your-bucket-name>`** with your bucket's exact name. Keep `/website/*` at the end.
+4. **Save changes**.
 
 ```json
 {
@@ -160,6 +165,7 @@ npm run preview   # serve dist/ → http://localhost:4173
 
 ```
 03-amazon-s3-static-website/
+├── bucket-policy.json         Copy-paste S3 bucket policy (website/ folder only)
 ├── index.html                 App shell
 ├── public/                    favicon + images
 ├── src/
